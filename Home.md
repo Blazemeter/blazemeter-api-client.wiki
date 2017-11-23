@@ -10,7 +10,7 @@ Just add the following dependency to your pom.xml file:
 </dependency>
 ```
 
-For easier development we wrapped a lot of additional options in one simple class: BlazeMeterUtils. See short instructions how you can use it.
+For easier development we wrapped a lot of additional options in one simple class: [BlazeMeterUtils.java](BlazeMeterUtils.java). See short instructions [how you can use it](BlazeMeterUtils-guide).
 
 If you use proxy server see instructions [how to set up proxy](Proxy-Configuration).
 
