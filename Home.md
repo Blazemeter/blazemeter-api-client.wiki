@@ -17,14 +17,17 @@ If you use proxy server see instructions how to set up proxy.
 Now a short list of features of this library:
 
 * <h4>User</h4>
+
    - Get list of user Accounts;
 
 * <h4>Account</h4>
+
    - Create Workspace;
 
    - Get list of Workspaces;
 
 * <h4>Workspace</h4>
+
    - Create Project;
 
    - Get list of Projects;
@@ -34,6 +37,7 @@ Now a short list of features of this library:
    - Get list of Multi Tests;
 
 * <h4>Project</h4>
+
    - Create Single Test;
 
    - Get list of Single Tests;
@@ -41,17 +45,21 @@ Now a short list of features of this library:
    - Get list of Multi Tests;
 
 * <h4>Single Test</h4>
+
    - Start;
 
    - Start external;
 
 * <h4>Multi Test</h4>
+
   - Start;
 
 * <h4>Anonymous Test</h4>
+
    - Start external;
 
 * <h4>Session</h4>
+
    - Send data;
 
    - Post properties;
@@ -61,6 +69,7 @@ Now a short list of features of this library:
    - Terminate external;
 
 * <h4>Master</h4>
+
    - Get public report link;
 
    - Download JUnit report;
