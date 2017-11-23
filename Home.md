@@ -12,7 +12,7 @@ Just add the following dependency to your pom.xml file:
 
 For easier development we wrapped a lot of additional options in one simple class: BlazeMeterUtils. See short instructions how you can use it.
 
-If you use proxy server see instructions how to set up proxy.
+If you use proxy server see instructions [how to set up proxy](/Proxy-Configuration).
 
 Now a short list of features of this library:
 
