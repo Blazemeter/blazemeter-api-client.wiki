@@ -2,11 +2,13 @@ BlazeMeter API client provide you capabilities for working with BlazeMeter API f
 
 Just add the following dependency to your pom.xml file:
 
-`<dependency>`
-    `<groupId>x</groupId>`
-    `<artifactId>x</artifactId>`
-    `<version>x</version>`
-`</dependency>`
+```
+<dependency>
+    <groupId>x</groupId>
+    <artifactId>x</artifactId>
+    <version>x</version>
+</dependency>
+```
 
 For easier development we wrapped a lot of additional options in one simple class: BlazeMeterUtils. See short instructions how you can use it.
 
@@ -14,41 +16,41 @@ If you use proxy server see instructions how to set up proxy.
 
 Now a short list of features of this library:
 
-* User
+* <h4>User</h4>
    - Get list of user Accounts;
 
-* Account
+* <h4>Account</h4>
    - Create Workspace;
    - Get list of Workspaces;
 
-* Workspace
+* <h4>Workspace</h4>
    - Create Project;
    - Get list of Projects;
    - Get list of Single Tests;
    - Get list of Multi Tests;
 
-* Project
+* <h4>Project</h4>
    - Create Single Test;
    - Get list of Single Tests;
    - Get list of Multi Tests;
 
-* Single Test
+* <h4>Single Test</h4>
    - Start;
    - Start external;
 
-* Multi Test
+* <h4>Multi Test</h4>
   - Start;
 
-* Anonymous Test
+* <h4>Anonymous Test</h4>
    - Start external;
 
-* Session
+* <h4>Session</h4>
    - Send data;
    - Post properties;
    - Download JTL report;
    - Terminate external;
 
-* Master
+* <h4>Master</h4>
    - Get public report link;
    - Download JUnit report;
    - Get list of Sessions;
