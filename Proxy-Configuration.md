@@ -21,7 +21,5 @@ If you need use proxy server with/without authentication, specify these properti
 * Or add additional parameters to your startup script: 
 
 ```  
-
-java ... -Dhttp.proxyHost=host -Dhttp.proxyPort=port -Dhttp.proxyUser=user -Dhttp.proxyPass=pass ... 
-
+-Dhttp.proxyHost=host -Dhttp.proxyPort=port -Dhttp.proxyUser=user -Dhttp.proxyPass=pass
 ```
