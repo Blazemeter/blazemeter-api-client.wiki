@@ -6,7 +6,7 @@
 
 * `dataAddress` - BlazeMeter data address: `http://data.blazemeter.com/`
 
-* [notifier](#user-notifications) - user notifier. Notify to user about main steps of your workflow.
+* [`notifier`](#user-notifications) - user notifier. Notify to user about main steps of your workflow.
 
 * [`logger`](#logging) - logger, for log events of http requests / response etc.
 
