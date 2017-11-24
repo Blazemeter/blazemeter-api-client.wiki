@@ -16,7 +16,7 @@ If you use proxy server see instructions [how to set up proxy](Proxy-Configurati
 
 Now a short list of features of this library:
 
-* <h4>User</h4>
+* [<h4>User</h4>](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/api/explorer/User.java)
 
    - Get list of user Accounts;
 
