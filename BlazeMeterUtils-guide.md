@@ -8,7 +8,7 @@
 
 * [notifier](#user-notifications) - user notifier. Notify to user about main steps of your workflow.
 
-* `[logger](#logging)` - logger, for log events of http requests / response etc.
+* [`logger`](#logging) - logger, for log events of http requests / response etc.
 
 ### User Notifications 
 
