@@ -27,6 +27,58 @@ public class ConsoleUserNotifier implements UserNotifier {
 
 ### Logging 
 
+Each developer or application use different logging libraries in their code such as `slf4j`, `java logger`, `apache-logger` etc. We provide an opportunity to save your favorite logging library in your application, because we use just logging wrapper in our code: [our Logging interface](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/api/logging/Logger.java). Example how add our logs to your log file:
+
+```
+
+public class BlazeMeterLoggingWrapper implements Logger {
+
+    // or other Logger type.
+    public static final org.slf4j.Logger logger = org.slf4j.LoggerFactory.getLogger(BlazeMeterLoggingWrapper.class);
+
+    @Override
+    public void debug(String message) {
+        logger.debug(message);
+    }
+
+    @Override
+    public void debug(String message, Throwable throwable) {
+        logger.debug(message, throwable);
+    }
+
+    @Override
+    public void info(String message) {
+        logger.info(message);
+    }
+
+    @Override
+    public void info(String message, Throwable throwable) {
+        logger.info(message, throwable);
+    }
+
+    @Override
+    public void warn(String message) {
+        logger.warn(message);
+    }
+
+    @Override
+    public void warn(String message, Throwable throwable) {
+        logger.warn(message, throwable);
+    }
+
+    @Override
+    public void error(String message) {
+        logger.error(message);
+    }
+
+    @Override
+    public void error(String message, Throwable throwable) {
+        logger.error(message, throwable);
+    }
+}
+
+```
+
 ### HTTP Client
 
 If you use proxy server see instructions [how to set up proxy](Proxy-Configuration).
