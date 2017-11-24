@@ -2,9 +2,9 @@
 
 * `apiKeyId` and `apiKeySecret` - BlazeMeter Api Key Id and BlazeMeter Api Key Secret. You can find it under your [Settings => API Keys](https://a.blazemeter.com/app/#/settings/api-keys).
 
-* `address` - BlazeMeter app address: `http://a.blazemeter.com/`
+* `address` - BlazeMeter app address: `https://a.blazemeter.com/`
 
-* `dataAddress` - BlazeMeter data address: `http://data.blazemeter.com/`
+* `dataAddress` - BlazeMeter data address: `https://data.blazemeter.com/`
 
 * [`notifier`](#user-notifications) - user notifier. Notify to user about main steps of your workflow.
 
