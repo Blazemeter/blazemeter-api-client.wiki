@@ -17,77 +17,50 @@ If you use proxy server see instructions [how to set up proxy](Proxy-Configurati
 Now a short list of features of this library:
 
 * [**User**](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/api/explorer/User.java)
-
    - Get list of user Accounts;
 
-* <h4>Account</h4>
-
+* [**Account**](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/api/explorer/Account.java)
    - Create Workspace;
-
    - Get list of Workspaces;
 
-* <h4>Workspace</h4>
-
+* [**Workspace**](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/api/explorer/Workspace.java)
    - Create Project;
-
    - Get list of Projects;
-
    - Get list of Single Tests;
-
    - Get list of Multi Tests;
 
-* <h4>Project</h4>
-
+* [**Project**](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/api/explorer/Project.java)
    - Create Single Test;
-
    - Get list of Single Tests;
-
    - Get list of Multi Tests;
 
-* <h4>Single Test</h4>
-
+* [**Single Test**](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/api/explorer/test/SingleTest.java)
    - Start;
-
    - Start external;
 
-* <h4>Multi Test</h4>
-
+* [**Multi Test**](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/api/explorer/test/MultiTest.java)
   - Start;
 
-* <h4>Anonymous Test</h4>
-
+* [**Anonymous Test**](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/api/explorer/test/AnonymousTest.java)
    - Start external;
 
-* <h4>Session</h4>
-
+* [**Session**](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/api/explorer/Session.java)
    - Send data;
-
    - Post properties;
-
    - Download JTL report;
-
    - Terminate external;
 
-* <h4>Master</h4>
-
+* [**Master**](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/api/explorer/Master.java)
    - Get public report link;
-
    - Download JUnit report;
-
    - Get list of Sessions;
-
    - Stop;
-
    - Terminate;
-
    - Get Master status;
-
    - Get summary report;
-
    - Get functional report;
-
    - Post notes;
-
+   - Post properties;
    - Get CI status;
 
 
