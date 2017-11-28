@@ -14,7 +14,7 @@ This flow use the following algorithm:
    2. Post Notes to Master;
    3. Post Properties to Master;
    4. Waiting for finish Master:
-      * Get Master Status and sleep for N seconds (By default N = 10sec. You can change it by set `bzm.checkTimeout` system property)
+      * Get Master Status and sleep for N seconds (By default N = 10sec. You can change it by set Java System property `bzm.checkTimeout`)
    5. Run [CiPostProcess](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/ciworkflow/CiPostProcess.java#L42):
       * Validate CI Status;
       * Download JUnit report if it required by user;
