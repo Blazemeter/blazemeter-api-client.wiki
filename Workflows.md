@@ -1,4 +1,4 @@
-### Start Test
+### Run Test
 This flow you can see in [CiBuild.java](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/ciworkflow/CiBuild.java#L40). This Class takes the following parameters: 
    * `test` - the test, that will be start on the BlazeMeter;
    * `properties` - properties, that will be send to the `test`. Properties must be a comma-separated string of `key=value` pairs, for example: `username=USER_ADMIN,password=ADMIN_PASS`;
