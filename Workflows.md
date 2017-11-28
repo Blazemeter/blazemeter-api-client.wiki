@@ -9,7 +9,7 @@ This flow you can see in [CiBuild.java](https://github.com/Blazemeter/blazemeter
    * `jtlPath` - path in which will be saved JUnit report;
    * `workspaceDir` - parent path to `junitPath` and `jtlPath`.
 
-This flow is used the following algorithm:
+This flow used the following algorithm:
    1. Start your test;
    2. Post Notes to Master;
    3. Post Properties to Master;
@@ -22,7 +22,7 @@ This flow is used the following algorithm:
       * Download summary report.
 
 ### Get list of test
-This flow you can see in [TestsListFlow.java](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/ciworkflow/TestsListFlow.java#L30). This method return list of test from all your account and workspaces. It's used the following algorithm:
+This flow you can see in [TestsListFlow.java](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/ciworkflow/TestsListFlow.java#L30). This method return list of test from all your account and workspaces. It used the following algorithm:
    1. Get all accounts;
    2. For each account get workspaces;
    3. For each workspace get all tests;
