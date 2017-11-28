@@ -9,7 +9,17 @@ This flow you can see in [CiBuild.java](https://github.com/Blazemeter/blazemeter
    * `jtlPath` - path in which will be saved JUnit report;
    * `workspaceDir` - parent path to `junitPath` and `jtlPath`.
 
-   
+This flow is used the following algorithm:
+   1. Start your test;
+   2. Post Notes to Master;
+   3. Post Properties to Master;
+   4. Waiting for finish Master:
+      * Get Master Status and sleep for N seconds (By default N = 10sec. You can change it by set `bzm.checkTimeout` system property)
+   5. Run [CiPostProcess](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/ciworkflow/CiPostProcess.java#L42):
+      * Validate CI Status;
+      * Download JUnit report if it required by user;
+      * Download JTL report if it required by user;
+      * Download summary report.
 
 ### Get list of test
 This flow you can see in [TestsListFlow.java](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/ciworkflow/TestsListFlow.java#L30). This method return list of test from all your account and workspaces. It's used the following algorithm:
