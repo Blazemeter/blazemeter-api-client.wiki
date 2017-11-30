@@ -4,8 +4,8 @@ Just add the following dependency to your pom.xml file:
 
 ```
 <dependency>
-    <groupId>x</groupId>
-    <artifactId>x</artifactId>
+    <groupId>com.blazemeter</groupId>
+    <artifactId>blazemeter-api-client</artifactId>
     <version>x</version>
 </dependency>
 ```
