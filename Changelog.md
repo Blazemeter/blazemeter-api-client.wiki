@@ -1,4 +1,4 @@
-## 1.0
+## 1.0 (1st of December, 2017)
 
 * [**User**](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/api/explorer/User.java)
    - Get list of user Accounts;
