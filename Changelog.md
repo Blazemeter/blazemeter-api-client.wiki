@@ -1,7 +1,7 @@
 ## 1.1 (upcoming)
 
-* Fixed: modify URL
-* Added: Get User
+* `Fixed`: modify URL
+* `Added`: Get User (`/api/v4/user`)
 
 ## 1.0 (1st of December, 2017)
 
