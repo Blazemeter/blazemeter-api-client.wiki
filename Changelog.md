@@ -1,6 +1,7 @@
 ## 1.1 (upcoming)
 
-* `Fixed`: modify URL
+* `Fixed`: call modify URL in HttpUtils
+* `Fixed`: use `/multi-tests/` instead of `/collections/`
 * `Added`: Get User (`/api/v4/user`)
 
 ## 1.0 (1st of December, 2017)
