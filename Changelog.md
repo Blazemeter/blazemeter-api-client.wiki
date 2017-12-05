@@ -26,12 +26,17 @@
 * [**Single Test**](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/api/explorer/test/SingleTest.java)
    - Start;
    - Start external;
+   - Get Single test;
 
 * [**Multi Test**](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/api/explorer/test/MultiTest.java)
   - Start;
+  - Get Multi test;
 
 * [**Anonymous Test**](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/api/explorer/test/AnonymousTest.java)
    - Start external;
+
+* [**Test Detector**](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/api/explorer/test/TestDetector.java)
+   - Detect Test;
 
 * [**Session**](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/api/explorer/Session.java)
    - Send data;
