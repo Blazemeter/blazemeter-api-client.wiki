@@ -2,6 +2,7 @@
 
 * `Added`: Get User (`/api/v4/user`)
 * `Added`: params to `GET` list requests
+* `Added`: expand `UserNotifier` interface
 * `Fixed`: invoke `modifyURL` method in HttpUtils
 * `Fixed`: use `/multi-tests/` instead of `/collections/`
 
