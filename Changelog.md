@@ -1,8 +1,9 @@
 ## 1.1 (upcoming)
 
+* `Added`: Get User (`/api/v4/user`)
+* `Added`: params to `GET` list requests
 * `Fixed`: invoke `modifyURL` method in HttpUtils
 * `Fixed`: use `/multi-tests/` instead of `/collections/`
-* `Added`: Get User (`/api/v4/user`)
 
 ## 1.0 (1st of December, 2017)
 
