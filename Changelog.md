@@ -5,6 +5,7 @@
 * `Added`: expand `UserNotifier` interface
 * `Fixed`: invoke `modifyURL` method in HttpUtils
 * `Fixed`: use `/multi-tests/` instead of `/collections/`
+* Refactoring CiBuild and CiPostProcess
 
 ## 1.0 (1st of December, 2017)
 
