@@ -6,6 +6,7 @@
 * `Fixed`: invoke `modifyURL` method in HttpUtils
 * `Fixed`: use `/multi-tests/` instead of `/collections/`
 * `Fixed`: post `null` properties
+* `Fixed`: post multi-line notes
 * Refactoring [CiBuild](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/ciworkflow/CiBuild.java):
    - add `interrupt` method
    - add `start` method
