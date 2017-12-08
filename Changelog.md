@@ -1,6 +1,6 @@
 ## 1.1 (upcoming)
 
-* `Added`: Get User (`/api/v4/user`)
+* `Added`: Get User request (`/api/v4/user`)
 * `Added`: params to `GET` list requests
 * `Added`: expand `UserNotifier` interface
 * `Fixed`: invoke `modifyURL` method in HttpUtils
