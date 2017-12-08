@@ -5,7 +5,15 @@
 * `Added`: expand `UserNotifier` interface
 * `Fixed`: invoke `modifyURL` method in HttpUtils
 * `Fixed`: use `/multi-tests/` instead of `/collections/`
-* Refactoring CiBuild and CiPostProcess
+* `Fixed`: post `null` properties
+* Refactoring [CiBuild](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/ciworkflow/CiBuild.java):
+   - add `interrupt` method
+   - add `start` method
+   - add `doPostProcess` method
+   - change constructor params
+* Refactoring [CiPostProcess](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/ciworkflow/CiPostProcess.java):
+   - `Fixed`: save JUnit report
+   - `Fixed`: save JTL report
 
 ## 1.0 (1st of December, 2017)
 
