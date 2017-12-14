@@ -1,4 +1,4 @@
-## 1.1 (upcoming)
+## 1.1 (14th of December, 2017)
 
 * `Added`: Get User request (`/api/v4/user`)
 * `Added`: params to `GET` list requests
