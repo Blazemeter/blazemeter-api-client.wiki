@@ -1,3 +1,10 @@
+## 1.2 (upcoming)
+
+* `Added`: TestListFlow.getAllTestsForWorkspace method
+* `Added`: `throws exception` with error message instead of return `null` in `TestDetector` class 
+* `Fixed`: notify message in `CiBuild.waitForFinish` method
+* `Fixed`: message of `UnexpectedResponseException`
+
 ## 1.1 (14th of December, 2017)
 
 * `Added`: Get User request (`/api/v4/user`)
