@@ -1,9 +1,11 @@
 ## 1.2 (upcoming)
 
 * `Added`: TestListFlow.getAllTestsForWorkspace method
+* `Added`: 5 attempts for download `jtl` report
 * `Added`: `throws exception` with error message instead of return `null` in `TestDetector` class 
 * `Fixed`: notify message in `CiBuild.waitForFinish` method
 * `Fixed`: message of `UnexpectedResponseException`
+* `Fixed`: creation `jtl` path when no reports on the server
 
 ## 1.1 (14th of December, 2017)
 
