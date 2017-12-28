@@ -3,6 +3,7 @@
 * `Added`: TestListFlow.getAllTestsForWorkspace method
 * `Added`: 5 attempts for download `jtl` report
 * `Added`: `throws exception` with error message instead of return `null` in `TestDetector` class 
+* `Fixed`: save reports in default directory when it impossible use selected path
 * `Fixed`: notify message in `CiBuild.waitForFinish` method
 * `Fixed`: message of `UnexpectedResponseException`
 * `Fixed`: creation `jtl` path when no reports on the server
