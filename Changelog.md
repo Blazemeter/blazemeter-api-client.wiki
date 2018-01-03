@@ -1,4 +1,4 @@
-## 1.2 (upcoming)
+## 1.2 (3rd of January, 2018)
 
 * `Added`: TestListFlow.getAllTestsForWorkspace method
 * `Added`: 5 attempts for download `jtl` report
