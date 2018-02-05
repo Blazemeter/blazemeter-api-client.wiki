@@ -1,3 +1,7 @@
+## 1.3 (upcoming)
+
+* `Fixed`: Interrupt test at the booting state
+
 ## 1.2 (3rd of January, 2018)
 
 * `Added`: TestListFlow.getAllTestsForWorkspace method
