@@ -1,6 +1,11 @@
 ## 1.3 (upcoming)
 
+* `Added`: Use new API call for GET Sessions list for Master
+* `Added`: Send properties in start test request
+* `Added`: Notification about send notes & properties
 * `Fixed`: Interrupt test at the booting state
+* `Fixed`: Normalize file path in CiPostProcess user notification
+* `Fixed`: Return error message in `extractErrorMessage` method in `BlazeMeterUtils` class
 
 ## 1.2 (3rd of January, 2018)
 
