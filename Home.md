@@ -24,6 +24,7 @@ Now a short list of features of this library:
    - Get list of Workspaces;
 
 * [**Workspace**](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/api/explorer/Workspace.java)
+   - Get Workspace;
    - Create Project;
    - Get list of Projects;
    - Get list of Single Tests;
@@ -50,7 +51,6 @@ Now a short list of features of this library:
    - Detect Test;
 
 * [**Session**](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/api/explorer/Session.java)
-   - Send data;
    - Post properties;
    - Download JTL report;
    - Terminate external;
