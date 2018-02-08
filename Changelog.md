@@ -71,7 +71,6 @@
    - Detect Test;
 
 * [**Session**](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/api/explorer/Session.java)
-   - Send data;
    - Post properties;
    - Download JTL report;
    - Terminate external;
