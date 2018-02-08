@@ -1,8 +1,8 @@
-## 1.3 (upcoming)
+## 1.3 (8th of February, 2018)
 
 * `Added`: GET request for Workspace
 * `Added`: Use new API call for GET Sessions list for Master
-* `Added`: Send properties in start test request
+* `Added`: Send properties in start test request (only for Single tests)
 * `Added`: Notification about send notes & properties
 * `Fixed`: Interrupt test at the booting state
 * `Fixed`: `TestDetector` use `testType` for detect test
