@@ -38,6 +38,7 @@ Now a short list of features of this library:
 * [**Single Test**](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/api/explorer/test/SingleTest.java)
    - Start;
    - Start external;
+   - Start with properties;
    - Get Single test;
 
 * [**Multi Test**](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/api/explorer/test/MultiTest.java)
