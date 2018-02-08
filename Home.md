@@ -37,7 +37,6 @@ Now a short list of features of this library:
 
 * [**Single Test**](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/api/explorer/test/SingleTest.java)
    - Start;
-   - Start external;
    - Start with properties;
    - Get Single test;
 
@@ -45,16 +44,12 @@ Now a short list of features of this library:
   - Start;
   - Get Multi test;
 
-* [**Anonymous Test**](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/api/explorer/test/AnonymousTest.java)
-   - Start external;
-
 * [**Test Detector**](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/api/explorer/test/TestDetector.java)
    - Detect Test;
 
 * [**Session**](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/api/explorer/Session.java)
    - Post properties;
    - Download JTL report;
-   - Terminate external;
 
 * [**Master**](https://github.com/Blazemeter/blazemeter-api-client/blob/master/src/main/java/com/blazemeter/api/explorer/Master.java)
    - Get public report link;
