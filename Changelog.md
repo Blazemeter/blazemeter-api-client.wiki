@@ -1,3 +1,7 @@
+## 1.4 (upcoming)
+
+* `Fixed`: Start test with properties
+
 ## 1.3 (8th of February, 2018)
 
 * `Added`: GET request for Workspace
