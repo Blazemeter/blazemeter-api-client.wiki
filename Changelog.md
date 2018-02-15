@@ -1,4 +1,4 @@
-## 1.4 (upcoming)
+## 1.4 (15th of February, 2018)
 
 * `Fixed`: Start test with properties
 * `Fixed`: Don't failure build if cannot `postNotes` or `generatePublicToken`
