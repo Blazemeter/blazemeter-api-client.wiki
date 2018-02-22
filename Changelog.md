@@ -1,3 +1,8 @@
+## 1.5 (upcoming)
+* `Fixed`: If HTTP request has been interrupted that will be throws `InterruptRuntimeException` immediately
+* `Fixed`: Download `Artifact's.zip` for Taurus tests 
+*  Build with Java 7
+
 ## 1.4 (15th of February, 2018)
 
 * `Fixed`: Start test with properties
