@@ -1,5 +1,5 @@
 ## 1.5 (upcoming)
-* `Fixed`: If HTTP request has been interrupted that will be throws `InterruptRuntimeException` immediately
+* `Fixed`: If HTTP request has been interrupted than will be throws `InterruptRuntimeException` immediately
 * `Fixed`: Download `Artifact's.zip` for Taurus tests 
 *  Build with Java 7
 
