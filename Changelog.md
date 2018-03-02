@@ -1,3 +1,6 @@
+## 1.6 (2nd of March, 2018)
+* `Fixed`: If HTTP request throws Execution Exception than will be throws `IOException`
+
 ## 1.5 (20th of February, 2018)
 * `Fixed`: If HTTP request has been interrupted than will be throws `InterruptRuntimeException` immediately
 * `Fixed`: Download `Artifact's.zip` for Taurus tests 
