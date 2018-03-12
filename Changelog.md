@@ -1,5 +1,6 @@
-## 1.7 (umcoming)
+## 1.7 (12th of March, 2018)
 * `Fixed`: download JTL from private location
+* `Fixed`: round summary report values
 
 ## 1.6 (2nd of March, 2018)
 * `Fixed`: If HTTP request throws Execution Exception than will be throws `IOException`
