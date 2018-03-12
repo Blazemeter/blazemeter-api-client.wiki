@@ -1,3 +1,6 @@
+## 1.7 (umcoming)
+* `Fixed`: download JTL from private location
+
 ## 1.6 (2nd of March, 2018)
 * `Fixed`: If HTTP request throws Execution Exception than will be throws `IOException`
 
