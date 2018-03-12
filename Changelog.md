@@ -1,5 +1,5 @@
 ## 1.7 (12th of March, 2018)
-* `Fixed`: download JTL from private location
+* `Fixed`: download JTL: Add Base URL when there isn’t
 * `Fixed`: round summary report values
 
 ## 1.6 (2nd of March, 2018)
