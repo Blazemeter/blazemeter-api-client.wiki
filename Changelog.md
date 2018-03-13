@@ -1,3 +1,6 @@
+## 1.8 (upcoming)
+* `Fixed`: unzip `JTL` that contains nested folders and files
+
 ## 1.7 (12th of March, 2018)
 * `Fixed`: download JTL: Add Base URL when there isn’t
 * `Fixed`: round summary report values
