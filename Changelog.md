@@ -1,4 +1,4 @@
-## 1.8 (upcoming)
+## 1.8 (15th of March, 2018)
 * `Fixed`: unzip `JTL` that contains nested folders and files
 
 ## 1.7 (12th of March, 2018)
