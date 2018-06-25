@@ -1,4 +1,4 @@
-## 1.9 (upcoming)
+## 1.9 (25th of June, 2018)
 * `Added`: upload test files before start test
 
 ## 1.8 (15th of March, 2018)
