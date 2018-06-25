@@ -1,3 +1,6 @@
+## 1.9 (upcoming)
+* `Added`: upload test files before start test
+
 ## 1.8 (15th of March, 2018)
 * `Fixed`: unzip `JTL` that contains nested folders and files
 
