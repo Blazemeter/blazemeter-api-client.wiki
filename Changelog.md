@@ -1,3 +1,6 @@
+## 1.10 (27th of June, 2018)
+* `Fixed`: upload test files before start for Taurus and FunctionaApi tests
+
 ## 1.9 (25th of June, 2018)
 * `Added`: upload test files before start test
 
