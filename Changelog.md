@@ -1,3 +1,6 @@
+## 1.11 (17th of July, 2018)
+* `Fixed`: set `scriptType` for Taurus and JMeter test when update test filename
+
 ## 1.10 (27th of June, 2018)
 * `Fixed`: upload test files before start for Taurus and FunctionalApi tests
 
