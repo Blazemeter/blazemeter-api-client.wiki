@@ -1,3 +1,6 @@
+## 1.12 (24th of July, 2018)
+* `Added`: Test files validation
+
 ## 1.11 (17th of July, 2018)
 * `Fixed`: set `scriptType` for Taurus and JMeter test when update test filename
 
