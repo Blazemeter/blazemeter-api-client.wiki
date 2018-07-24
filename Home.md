@@ -6,7 +6,7 @@ Just add the following dependency to your pom.xml file:
 <dependency>
     <groupId>com.blazemeter</groupId>
     <artifactId>blazemeter-api-client</artifactId>
-    <version>1.11</version>
+    <version>1.12</version>
 </dependency>
 ```
 
