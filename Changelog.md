@@ -1,3 +1,6 @@
+## 1.13 (24th of August, 2018)
+* `Fixed`: Retry Interceptor. Use Java property `bzm.request.retries.count` for config retries count (by default it is 3). Will retry only `GET` requests in case if response code was not 2** or was throw `SocketTimeoutException`
+
 ## 1.12 (24th of July, 2018)
 * `Added`: Test files validation
 
