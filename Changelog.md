@@ -1,3 +1,7 @@
+## 1.14 (9th of September, 2018)
+* `Fixed`: send properties to New Taurus test
+* `Added`: logging example and logging formatter
+
 ## 1.13 (24th of August, 2018)
 * `Fixed`: Retry Interceptor. Use Java property `bzm.request.retries.count` for config retries count (by default it is 3). Will retry only `GET` requests in case if response code was not 2** or was throw `SocketTimeoutException`
 
